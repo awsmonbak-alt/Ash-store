@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Official ASHMC store — Ranks, Crate Keys, and Combat Perks in a dark-red crimson theme." />
+  <title>ASHMC — Official Server Store</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#store-catalog">Skip to store catalog</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand" aria-label="ASHMC Home">
+        <span class="brand-logo" aria-hidden="true">
+          <svg viewBox="0 0 48 48" width="40" height="40" fill="none">
+            <defs>
+              <linearGradient id="ashCrestGrad" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#f87171" />
+                <stop offset="48%" stop-color="#dc2626" />
+                <stop offset="100%" stop-color="#450a0a" />
+              </linearGradient>
+            </defs>
+            <polygon points="24,2 44,13 44,35 24,46 4,35 4,13" fill="url(#ashCrestGrad)" stroke="#fecaca" stroke-opacity="0.35" stroke-width="1.4" />
+            <path d="M24 10L34 35H28.8L26.8 29.5H21.2L19.2 35H14L24 10ZM22.8 25.3H25.2L24 21.3L22.8 25.3Z" fill="#fff5f5" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">ASH<span class="accent">MC</span></span>
+          <span class="brand-tag">CRIMSON PVP &amp; SMP</span>
+        </span>
+      </a>
+
+      <nav class="header-actions" aria-label="Store controls">
+        <button type="button" class="ip-pill" id="copyIpBtn" data-ip="mc.ashpvp.me" title="Copy server IP">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span class="ip-label">mc.ashpvp.me</span>
+          <span class="ip-action" id="copyIpStatus">Copy IP</span>
+        </button>
+
+        <button type="button" class="nav-tab-btn" id="openLogsBtn" aria-label="Open order logs">
+          <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2" stroke-linecap="round" stroke-linejoin="round" />
+            <rect x="9" y="3" width="6" height="4" rx="1" />
+            <path d="M9 12h6M9 16h4" stroke-linecap="round" />
+          </svg>
+          <span>Order Logs</span>
+          <span class="badge-pill" id="logsCount">0</span>
+        </button>
+
+        <button type="button" class="login-tab-btn" id="openLoginBtn" aria-label="Player Login">
+          <img id="headerSkinAvatar" class="header-avatar" src="https://minotar.net/helm/MHF_Steve/32.png" alt="" width="22" height="22" hidden />
+          <span id="loginTabLabel">Login</span>
+        </button>
+
+        <button type="button" class="mobile-menu-btn" id="openMobileMenuBtn" aria-label="Open menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round" />
+          </svg>
+          <span>Menu</span>
+        </button>
+
+        <button type="button" class="cart-btn" id="openCartBtn" aria-label="Open shopping cart">
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="9" cy="21" r="1.5" />
+            <circle cx="19" cy="21" r="1.5" />
+            <path d="M2.5 3h2.2l2.4 11.5a2 2 0 0 0 2 1.6h8.8a2 2 0 0 0 2-1.5L21.5 7H6.2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <span>Cart</span>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy anim-enter" style="--delay: 40ms;">
+          <p class="eyebrow">ASHMC STOREFRONT • DARK CRIMSON EDITION</p>
+          <h1>Rule the Arena on <span class="gradient-text">ASHMC</span></h1>
+          <p class="hero-subtitle">
+            Browse crimson ranks, high-value crate keys, and PvP perks freely. When you add an item to your cart, sign in with your Minecraft IGN to preview your skin and link delivery.
+          </p>
+          <div class="hero-cta-row">
+            <a href="#store-catalog" class="btn btn-primary">Explore Store</a>
+            <button type="button" class="btn btn-ghost" id="heroCopyBtn">Copy mc.ashpvp.me</button>
+          </div>
+        </div>
+
+        <div class="hero-card anim-enter" style="--delay: 140ms;" aria-label="Featured package">
+          <div class="hero-card-badge">FEATURED TIER</div>
+          <div class="hero-card-icon" aria-hidden="true">
+            <svg viewBox="0 0 64 64" width="52" height="52" fill="none">
+              <circle cx="32" cy="32" r="28" fill="rgba(220, 38, 38, 0.16)" stroke="rgba(248, 113, 113, 0.36)" />
+              <path d="M16 42L21 22L32 32L43 22L48 42H16Z" fill="#ef4444" stroke="#fecaca" stroke-width="1.5" stroke-linejoin="round" />
+              <rect x="16" y="45" width="32" height="4" rx="2" fill="#fca5a5" />
+            </svg>
+          </div>
+          <h2>CRIMSON RANK</h2>
+          <p class="hero-card-desc">Priority queue, `[CRIMSON]` chat prefix, 5 homes, and monthly Ember Key.</p>
+          <div class="hero-card-price">$14.99</div>
+          <button type="button" class="btn btn-primary btn-block" data-add-id="rank-crimson">Add to Cart</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="catalog-section" id="store-catalog">
+      <div class="container">
+        <div class="toolbar">
+          <div class="tabs" role="tablist" aria-label="Package categories">
+            <button type="button" class="tab active" role="tab" aria-selected="true" data-category="all">All Items</button>
+            <button type="button" class="tab" role="tab" aria-selected="false" data-category="ranks">Ranks</button>
+            <button type="button" class="tab" role="tab" aria-selected="false" data-category="keys">Crate Keys</button>
+            <button type="button" class="tab" role="tab" aria-selected="false" data-category="perks">Perks</button>
+          </div>
+
+          <label class="sort-control">
+            <span>Sort by</span>
+            <select id="sortSelect" aria-label="Sort store packages">
+              <option value="featured">Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="products-grid" id="productsGrid" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-name">ASH<span class="accent">MC</span></span>
+        <p>Not affiliated with Mojang AB or Microsoft. All purchases are final once claimed in-game.</p>
+      </div>
+      <p class="footer-meta">Server IP: <code>mc.ashpvp.me</code></p>
+    </div>
+  </footer>
+
+  <!-- Backdrop -->
+  <div class="backdrop" id="backdrop" hidden></div>
+
+  <!-- Mobile Menu Drawer -->
+  <aside class="mobile-menu-drawer" id="mobileMenuDrawer" aria-label="Mobile navigation menu" aria-hidden="true">
+    <div class="drawer-header">
+      <div>
+        <h2>ASHMC Menu</h2>
+        <p class="drawer-subtitle">Server IP, Login &amp; Order Logs</p>
+      </div>
+      <button type="button" class="icon-btn" id="closeMobileMenuBtn" aria-label="Close menu">&times;</button>
+    </div>
+
+    <div class="mobile-menu-body">
+      <button type="button" class="menu-sheet-btn" id="mobileLoginBtn">
+        <span id="mobileMenuLoginText">Player Login</span>
+        <span class="menu-sheet-hint">IGN &amp; Skin</span>
+      </button>
+
+      <button type="button" class="menu-sheet-btn" id="mobileLogsBtn">
+        <span>Order Logs</span>
+        <span class="badge-pill" id="mobileLogsCount">0</span>
+      </button>
+
+      <button type="button" class="menu-sheet-btn" id="mobileCopyIpBtn">
+        <span>Copy Server IP</span>
+        <code>mc.ashpvp.me</code>
+      </button>
+    </div>
+  </aside>
+
+  <!-- Order Logs Drawer -->
+  <aside class="side-drawer" id="logsDrawer" aria-label="Order logs" aria-hidden="true">
+    <div class="drawer-header">
+      <div>
+        <h2>ASHMC Order Logs</h2>
+        <p class="drawer-subtitle">Local order history &amp; audit trail</p>
+      </div>
+      <button type="button" class="icon-btn" id="closeLogsBtn" aria-label="Close order logs">&times;</button>
+    </div>
+
+    <div class="logs-toolbar">
+      <div class="logs-filter-group" role="group" aria-label="Filter order logs">
+        <button type="button" class="log-filter-btn active" id="filterAllLogsBtn" data-log-filter="all">All Orders</button>
+        <button type="button" class="log-filter-btn" id="filterMineLogsBtn" data-log-filter="mine">My IGN</button>
+      </div>
+      <input
+        type="search"
+        id="logSearchInput"
+        class="log-search"
+        placeholder="Search ID or IGN..."
+        aria-label="Search order logs by ID or username"
+      />
+    </div>
+
+    <div class="drawer-body" id="logsListContainer" aria-live="polite"></div>
+
+    <div class="drawer-footer">
+      <div class="logs-actions">
+        <button type="button" class="btn btn-ghost" id="exportLogsBtn">Export JSON</button>
+        <button type="button" class="btn btn-ghost btn-danger-outline" id="clearLogsBtn">Clear Logs</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Player Login Modal -->
+  <div class="modal" id="loginModal" role="dialog" aria-modal="true" aria-labelledby="loginTitle" hidden>
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="loginTitle">Login to Add to Cart</h2>
+        <button type="button" class="icon-btn" id="closeLoginBtn" aria-label="Close login">&times;</button>
+      </div>
+
+      <form id="loginForm" novalidate>
+        <p class="modal-lead" id="loginPromptNote">
+          Enter your Minecraft username to view your skin and add items to your cart.
+        </p>
+
+        <div class="skin-preview-box" id="loginSkinPreview">
+          <img
+            id="loginSkinBody"
+            class="skin-body-img"
+            src="https://minotar.net/body/MHF_Steve/100.png"
+            alt="Minecraft player skin preview"
+            width="64"
+            height="112"
+          />
+          <div class="skin-meta">
+            <span class="skin-badge" id="loginSkinBadge">SKIN PREVIEW</span>
+            <strong id="loginSkinName">Steve (Default)</strong>
+            <small id="loginSkinHint">Type an IGN below to load skin</small>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="loginUsername">Minecraft Username (IGN)</label>
+          <input
+            type="text"
+            id="loginUsername"
+            name="loginUsername"
+            placeholder="e.g. Notch or AshPlayer"
+            maxlength="16"
+            autocomplete="off"
+            required
+          />
+          <small class="field-hint">3–16 characters (letters, numbers, underscores).</small>
+          <small class="field-error" id="loginUsernameError" role="alert"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="loginEdition">Client / Edition</label>
+          <select id="loginEdition" name="loginEdition">
+            <option value="Java Edition">Java Edition (1.21+)</option>
+            <option value="Bedrock / Geyser">Bedrock / Geyser</option>
+          </select>
+        </div>
+
+        <div class="modal-actions">
+          <button type="button" class="btn btn-ghost" id="cancelLoginBtn">Cancel</button>
+          <button type="submit" class="btn btn-primary" id="loginSubmitBtn">Continue to Cart</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Shopping Cart Drawer -->
+  <aside class="side-drawer" id="cartDrawer" aria-label="Shopping cart" aria-hidden="true">
+    <div class="drawer-header">
+      <div>
+        <h2>Your Cart</h2>
+        <p class="drawer-subtitle">Ready for ASHMC delivery</p>
+      </div>
+      <button type="button" class="icon-btn" id="closeCartBtn" aria-label="Close cart">&times;</button>
+    </div>
+
+    <div class="drawer-body" id="cartItemsContainer"></div>
+
+    <div class="drawer-footer">
+      <div class="subtotal-row">
+        <span>Subtotal</span>
+        <strong id="cartSubtotal">$0.00</strong>
+      </div>
+      <p class="tax-note">Prices shown in USD. No hidden fees.</p>
+      <button type="button" class="btn btn-primary btn-block" id="checkoutBtn" disabled>Proceed to Checkout</button>
+    </div>
+  </aside>
+
+  <!-- Checkout Modal -->
+  <div class="modal" id="checkoutModal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle" hidden>
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="checkoutTitle">ASHMC Checkout</h2>
+        <button type="button" class="icon-btn" id="closeModalBtn" aria-label="Close checkout">&times;</button>
+      </div>
+
+      <form id="checkoutForm" novalidate>
+        <div class="skin-preview-box compact" id="checkoutSkinPreview">
+          <img
+            id="checkoutSkinHelm"
+            class="skin-helm-img"
+            src="https://minotar.net/helm/MHF_Steve/100.png"
+            alt="Minecraft player head preview"
+            width="52"
+            height="52"
+          />
+          <div class="skin-meta">
+            <span class="skin-badge">RECIPIENT SKIN</span>
+            <strong id="checkoutSkinName">Steve (Default)</strong>
+            <small id="checkoutSkinSub">Updates live as you type your IGN</small>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="mcUsername">Minecraft Username (IGN)</label>
+          <input
+            type="text"
+            id="mcUsername"
+            name="mcUsername"
+            placeholder="e.g. Notch or AshPlayer"
+            maxlength="16"
+            autocomplete="off"
+            required
+          />
+          <small class="field-hint">3–16 characters (letters, numbers, underscores).</small>
+          <small class="field-error" id="usernameError" role="alert"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="playerPlatform">Client / Edition</label>
+          <select id="playerPlatform" name="playerPlatform">
+            <option value="Java Edition">Java Edition (1.21+)</option>
+            <option value="Bedrock / Geyser">Bedrock / Geyser</option>
+          </select>
+        </div>
+
+        <div class="order-summary" id="modalSummary"></div>
+
+        <label class="checkbox-row">
+          <input type="checkbox" id="agreeTerms" required />
+          <span>I confirm my username and skin match the account receiving my items.</span>
+        </label>
+        <small class="field-error" id="termsError" role="alert"></small>
+
+        <div class="modal-actions">
+          <button type="button" class="btn btn-ghost" id="cancelCheckoutBtn">Cancel</button>
+          <button type="submit" class="btn btn-primary">Confirm Order</button>
+        </div>
+      </form>
+
+      <div class="order-confirmation" id="orderConfirmation" hidden>
+        <h3>Order Logged</h3>
+        <p id="confirmationDetails"></p>
+        <p class="integration-note">
+          Saved to <strong>Order Logs</strong> in your browser. Connect your payment provider or Tebex/CraftingStore webhook in <code>app.js</code> to process live payments and dispatch in-game commands.
+        </p>
+        <div class="modal-actions">
+          <button type="button" class="btn btn-ghost" id="viewOrderInLogsBtn">View Order Logs</button>
+          <button type="button" class="btn btn-primary" id="doneOrderBtn">Done</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
